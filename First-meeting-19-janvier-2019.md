@@ -11,3 +11,4 @@ Main concept:
 - Begin with the first FREE subscription with Wordpress.
 
 
+Yanis & Nicolas
